@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/deadrat-in/jsonresume-theme-folio/compare/v1.3.1...v2.0.0) (2026-12-04)
+
+
+* feat!: remove bundled folio-export CLI in favor of @deadrat/cvnt ([#2](https://github.com/deadrat-in/jsonresume-theme-folio/issues/2)) ([f7db2da](https://github.com/deadrat-in/jsonresume-theme-folio/commit/f7db2da1473c1e41dd065220382306eef0f10021))
+
+
+### BREAKING CHANGES
+
+* removed folio-export CLI and puppeteer peer/dev dependencies; use @deadrat/cvnt for PDF export.
+
+* docs: document global install and direct cvnt usage
+
 ## [1.3.1](https://github.com/deadrat-in/jsonresume-theme-folio/compare/v1.3.0...v1.3.1) (2026-09-02)
 
 
