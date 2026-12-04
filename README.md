@@ -40,17 +40,23 @@ Point your `resume.json` at the theme:
 
 ### 📄 Single-Page & Multi-Page PDF Export (with `@deadrat/cvnt`)
 
-For single-page PDFs (exact height, zero trailing whitespace) or multi-page PDFs, use [`@deadrat/cvnt`](https://github.com/deadrat-in/CVnt):
+For single-page PDFs (exact height, zero trailing whitespace) or multi-page PDFs, install [`@deadrat/cvnt`](https://github.com/deadrat-in/CVnt), this theme, and `puppeteer` (required by `@deadrat/cvnt` for headless Chromium PDF rendering) globally:
+
+```bash
+npm install -g @deadrat/cvnt jsonresume-theme-folio puppeteer
+```
+
+Then invoke `cvnt` directly:
 
 ```bash
 # 1. Export exact single page (default, 242mm width, zero empty whitespace):
-npx @deadrat/cvnt export resume.json --theme jsonresume-theme-folio -o resume.pdf
+cvnt export resume.json --theme jsonresume-theme-folio -o resume.pdf
 
 # 2. Custom width single page:
-npx @deadrat/cvnt export resume.json --theme jsonresume-theme-folio -w 260mm
+cvnt export resume.json --theme jsonresume-theme-folio -w 260mm
 
 # 3. Export standard multi-page (A4 / Letter):
-npx @deadrat/cvnt export resume.json --theme jsonresume-theme-folio --multi-page --format A4
+cvnt export resume.json --theme jsonresume-theme-folio --multi-page --format A4
 ```
 
 You can also customize width or options directly in your `resume.json`:
